@@ -1,0 +1,6 @@
+{
+  "name": "TriggerApp — Android Automation Studio",
+  "description": "Complete Kotlin + Jetpack Compose + Material 3 Android automation utility (TriggerApp) with interactive simulator and full source project export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
